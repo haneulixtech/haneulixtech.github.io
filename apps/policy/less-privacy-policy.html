@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="Privacy Policy for LESS – Minimalist Launcher (com.tools.less).">
+  <title>Privacy Policy — LESS – Minimalist Launcher — Haneulix</title>
+  <link rel="icon" href="../../Dynamic%20Red%20Space-Tech%20Mark.png" type="image/png">
+  <link rel="stylesheet" href="../../style.css">
+  <style>
+    .policy-main { max-width: 900px; padding-top: 48px; padding-bottom: 80px; }
+    .policy-main h1 { margin: 16px 0 8px; font: 600 clamp(36px,6vw,58px)/1.05 var(--display); letter-spacing: -.055em; }
+    .policy-meta { color: var(--muted); margin: 0 0 28px; }
+    .policy-main h2 { margin: 36px 0 12px; font: 600 24px/1.2 var(--display); }
+    .policy-main p, .policy-main li { color: var(--muted); line-height: 1.75; }
+    .policy-main strong { color: var(--text); }
+    .policy-main hr { border: 0; border-top: 1px solid var(--line); margin: 32px 0; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="../../#home"><img src="../../Dynamic%20Red%20Space-Tech%20Mark.png" alt="" class="brand-mark"><span>HANEULIX<span class="brand-dot">.</span></span></a>
+      <a class="back-link" href="../index.html">← Back to Apps</a>
+    </nav>
+  </header>
+  <main class="shell policy-main">
+    <span class="eyebrow">PRIVACY POLICY</span>
+    <h1>Privacy Policy — LESS – Minimalist Launcher</h1>
+    <p class="policy-meta"><strong>Effective Date:</strong> December 2, 2026<br><strong>Developer Contact:</strong> haneulixofficial@gmail.com<br><strong>Application ID:</strong> <code>com.tools.less</code></p>
+
+    <h2>1. Introduction</h2>
+    <p>LESS – Minimalist Launcher (“LESS”, “we”, “our”) is an offline-first Android home screen launcher designed to reduce distractions. Your privacy is fundamental to how LESS is built: <strong>we do not collect, store on external servers, sell, or share any personal data.</strong></p>
+
+    <h2>2. Information Processed Locally on Your Device</h2>
+    <p>All app functionality runs locally on your device. The following information is stored only in your device's private app storage:</p>
+    <ul>
+      <li><strong>User Preferences (DataStore):</strong> Your selected theme mode (AMOLED, Dark, Light, or System), accent color, home layout, clock format, date visibility, app icon visibility, onboarding completion status, and Focus Mode state.</li>
+      <li><strong>App Organization Metadata (Room Database):</strong> Which apps you have pinned to your home screen, which apps you have hidden, and local launch timestamps.</li>
+      <li><strong>Installed Launchable Apps:</strong> LESS reads the list of launchable applications on your device using Android's <code>LauncherApps</code> API and standard <code>&lt;queries&gt;</code> declarations (<code>ACTION_MAIN</code> / <code>CATEGORY_LAUNCHER</code>) solely to display, search, and launch your apps. App icons are cached temporarily in memory (<code>LruCache</code>) for performance and are never transmitted.</li>
+    </ul>
+
+    <h2>3. Permissions &amp; Special Access</h2>
+    <p>LESS only requests optional system access when you explicitly choose to use the corresponding feature:</p>
+    <ul>
+      <li><strong>Default Home Launcher Role (<code>ROLE_HOME</code>):</strong> Allows LESS to act as your device's home screen.</li>
+      <li><strong>Usage Access (<code>PACKAGE_USAGE_STATS</code>) — Optional:</strong> Used only if you enable screen-time tracking in the <strong>Focus &amp; Usage</strong> screen. LESS reads daily app usage locally via Android's <code>UsageStatsManager</code> to display your screen time summary. This data never leaves your device.</li>
+      <li><strong>Notification Policy Access (<code>ACCESS_NOTIFICATION_POLICY</code>) — Optional:</strong> Used only if you grant it so Focus Mode can toggle Do Not Disturb on your device.</li>
+      <li><strong>Expand Status Bar (<code>EXPAND_STATUS_BAR</code>):</strong> Used to open the notification shade when you swipe down on the home screen.</li>
+    </ul>
+    <p>LESS does <strong>not</strong> use <code>QUERY_ALL_PACKAGES</code>, Accessibility Services, or overlay permissions.</p>
+
+    <h2>4. No Internet, Analytics, or Third-Party Sharing</h2>
+    <ul>
+      <li>LESS has <strong>no backend server</strong> and does <strong>not</strong> connect to the internet to transmit user data.</li>
+      <li>LESS does <strong>not</strong> include advertising SDKs, third-party analytics, or crash-reporting trackers.</li>
+      <li>Because no data is collected or transmitted, no data is shared with third parties.</li>
+    </ul>
+
+    <h2>5. Data Retention &amp; Deletion</h2>
+    <p>All preferences and app metadata remain on your device until you clear the app's storage in <strong>Android Settings → Apps → LESS → Storage</strong> or uninstall the app, which permanently removes all locally stored data.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>LESS does not collect personal information from anyone, including children under 13.</p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>If future updates introduce new features that affect how data is handled, this Privacy Policy will be updated accordingly with a revised effective date.</p>
+
+    <h2>8. Contact Us</h2>
+    <p>If you have any questions or concerns about this Privacy Policy, please contact us at:<br><strong>Email:</strong> <a href="mailto:haneulixofficial@gmail.com">haneulixofficial@gmail.com</a></p>
+  </main>
+  <footer class="footer">
+    <div class="shell footer-main">
+      <a class="brand" href="../../#home"><img src="../../Dynamic%20Red%20Space-Tech%20Mark.png" alt="" class="brand-mark"><span>HANEULIX<span class="brand-dot">.</span></span></a>
+      <p>© 2026 Haneulix Technologies. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="../../main.js" defer></script>
+</body>
+</html>
