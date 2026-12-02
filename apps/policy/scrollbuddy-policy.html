@@ -4,11 +4,126 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090b12">
-  <title>ScrollBuddy — Privacy Policy</title>
-  <script>location.replace('https://mdwazidshah.github.io/apps/policy/scrollbuddy-policy.html');</script>
-  <meta http-equiv="refresh" content="0; url=https://mdwazidshah.github.io/apps/policy/scrollbuddy-policy.html">
+  <meta name="description" content="Privacy Policy for ScrollBuddy and ScrollBuddy Pro.">
+  <title>Privacy Policy — ScrollBuddy — Haneulix</title>
+  <link rel="icon" href="../../Dynamic%20Red%20Space-Tech%20Mark.png" type="image/png">
+  <link rel="stylesheet" href="../../style.css">
+  <style>
+    .policy-main { max-width: 900px; padding-top: 48px; padding-bottom: 80px; }
+    .policy-main h1 { margin: 16px 0 8px; font: 600 clamp(36px,6vw,58px)/1.05 var(--display); letter-spacing: -.055em; }
+    .policy-meta { color: var(--muted); margin: 0 0 28px; }
+    .policy-main h2 { margin: 36px 0 12px; font: 600 24px/1.2 var(--display); }
+    .policy-main h3 { margin: 24px 0 10px; font: 600 18px/1.3 var(--display); }
+    .policy-main p, .policy-main li { color: var(--muted); line-height: 1.75; }
+    .policy-main strong { color: var(--text); }
+    .policy-main hr { border: 0; border-top: 1px solid var(--line); margin: 32px 0; }
+  </style>
 </head>
-<body style="margin:0;background:#090b12;color:#f4f4f7;font:16px/1.6 system-ui,sans-serif;padding:24px">
-  <p>Opening privacy policy… <a style="color:#ff654b" href="https://mdwazidshah.github.io/apps/policy/scrollbuddy-policy.html">Continue</a></p>
+<body>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="../../#home"><img src="../../Dynamic%20Red%20Space-Tech%20Mark.png" alt="" class="brand-mark"><span>HANEULIX<span class="brand-dot">.</span></span></a>
+      <a class="back-link" href="../index.html">← Back to Apps</a>
+    </nav>
+  </header>
+  <main class="shell policy-main">
+    <span class="eyebrow">PRIVACY POLICY</span>
+    <h1>Privacy Policy for ScrollBuddy and ScrollBuddy Pro</h1>
+    <p class="policy-meta"><strong>Effective date:</strong> December 2, 2026 | <strong>Last updated:</strong> December 2, 2026<br><strong>Developer / Company:</strong> Haneulix</p>
+
+    <h2>Applies to</h2>
+    <ul>
+      <li><strong>ScrollBuddy: Track Every Reel</strong> (<code>com.tools.scrollbuddy</code>) — Free edition</li>
+      <li><strong>ScrollBuddy Pro: Reel Tracker</strong> (<code>com.tools.scrollbuddy.pro</code>) — Pro edition</li>
+    </ul>
+
+    <hr>
+
+    <h2>1. Who This Policy Covers</h2>
+    <p>This Privacy Policy applies to both applications published by <strong>Haneulix</strong> on Google Play: <strong>ScrollBuddy: Track Every Reel</strong> (<code>com.tools.scrollbuddy</code>) and <strong>ScrollBuddy Pro: Reel Tracker</strong> (<code>com.tools.scrollbuddy.pro</code>). Both editions share the same codebase and privacy practices.</p>
+
+    <h2>2. What These Apps Do</h2>
+    <p>ScrollBuddy and ScrollBuddy Pro are digital-wellbeing tools that count how many short-form videos (Reels, Shorts, and Spotlight) you scroll past on Instagram, YouTube, Facebook, and Snapchat, display an optional floating counter overlay, track weekly progress/streaks, and let you enable an optional Reels Blocker and Mindful Break reminders.</p>
+
+    <h2>3. Data Collected and How It Is Stored</h2>
+    <h3>A. On-Device Usage &amp; Preference Data (Stored Locally Only)</h3>
+    <p>All scroll-tracking data and app settings are stored exclusively on your device using Android <code>SharedPreferences</code> and a local SQLite database (<code>scroll_buddy.db</code>). Your scroll counts and browsing activity are never uploaded to Haneulix servers or shared with third parties.</p>
+    <p>We store the following locally on your device:</p>
+    <ul>
+      <li><strong>Daily and historical scroll counts</strong> for Instagram, YouTube, Facebook, and Snapchat — to show today's count, 7-day Progress charts, and streaks.</li>
+      <li><strong>Dates (<code>yyyy-MM-dd</code>)</strong> — to reset today's live counter each day and maintain local history.</li>
+      <li><strong>Goal &amp; blocker settings</strong> — daily scroll limit, per-app tracking toggles, Reels Blocker toggles (global, per-app, strict daily-limit lockout, and temporary lockout timer), and Mindful Break toggle.</li>
+      <li><strong>Floating bubble &amp; appearance preferences</strong> — app theme (<code>System</code>, <code>Light</code>, <code>Dark</code>, <code>AMOLED</code>), primary accent color, floating bubble screen coordinates, snooze timer, and onboarding completion status.</li>
+    </ul>
+
+    <h3>B. Optional Google Sign-In Account Data</h3>
+    <p>Signing in with Google on the Profile screen is completely optional. If you choose to sign in:</p>
+    <ul>
+      <li>We use <strong>Google Play Services Auth</strong> and <strong>Firebase Authentication</strong> to authenticate your Google account.</li>
+      <li>We access your <strong>Google display name, email address, and profile photo URL</strong> solely to personalize your Profile screen inside the app. Your profile photo is fetched over HTTPS for display and cached temporarily in memory on your device.</li>
+      <li>Signing out clears the active session from your device.</li>
+    </ul>
+    <p>Haneulix never collects your social media messages, chats, posts, watch history, passwords, payment details, contacts, location, camera, microphone, or advertising IDs.</p>
+
+    <h2>4. Accessibility Service — Why and How We Use It</h2>
+    <p>Both apps use Android's Accessibility Service (<code>ScrollAccessibilityService</code>) to accurately count short-form video transitions and enforce the optional Reels Blocker without requiring root access.</p>
+    <ul>
+      <li><strong>Events monitored:</strong> Scroll, window state, window content, click, and selection events (<code>TYPE_VIEW_SCROLLED</code>, <code>TYPE_WINDOW_STATE_CHANGED</code>, <code>TYPE_WINDOW_CONTENT_CHANGED</code>, <code>TYPE_VIEW_CLICKED</code>, <code>TYPE_VIEW_SELECTED</code>).</li>
+      <li><strong>Apps monitored:</strong> Supported short-video apps — <strong>Instagram</strong>, <strong>YouTube</strong>, <strong>Facebook</strong> (explicitly excluding Facebook Messenger), and <strong>Snapchat</strong>.</li>
+      <li><strong>What is processed in memory (on-device only):</strong> The service inspects active window view IDs, layout bounds, and lightweight visible viewer labels/cues (such as Reels/Shorts headers and visible creator/audio indicators on the active player) strictly in temporary volatile memory (RAM) to:
+        <ol>
+          <li>Confirm you are inside a full-screen Reels / Shorts / Spotlight viewer rather than Home feeds, Search, DMs, or comments;</li>
+          <li>Prevent double-counting the same video or counting backward rewinds and comment scrolling;</li>
+          <li>Trigger the optional <strong>Reels Blocker</strong> (navigating back when you enable blocking or exceed a strict daily limit).</li>
+        </ol>
+      </li>
+      <li><strong>What is never collected or stored:</strong> The service never reads or records passwords, private messages, form inputs, personal media, or activity from any other app, and never writes screen content to disk or transmits it over the network.</li>
+    </ul>
+    <p>Accessibility permission must be granted manually in Android Settings, and you can turn it off at any time to stop all tracking and blocking immediately.</p>
+
+    <h2>5. Overlay, Foreground Service &amp; Notification Permissions</h2>
+    <ul>
+      <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Used solely to render the optional, draggable floating counter bubble while you are actively inside supported short-video viewers.</li>
+      <li><strong>Foreground Service (<code>specialUse</code>) &amp; Notifications (<code>POST_NOTIFICATIONS</code>):</strong> When the floating counter overlay is active, the app runs a foreground service displaying a persistent, silent notification (<code>"ScrollBuddy Live Tracking — Brain counter active on Reels &amp; Shorts"</code>). With notification permission granted, the app can also send alerts when you exceed your daily scroll limit.</li>
+      <li><strong>Boot Completed (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Used only to refresh the ScrollBuddy home-screen widget after your device restarts.</li>
+    </ul>
+
+    <h2>6. Internet Permission</h2>
+    <p>Both apps declare <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions. These are used only when you choose to <strong>Sign In with Google</strong> (via Firebase Authentication / Google Sign-In), load your Google profile photo, or tap outbound links (Send Feedback, Rate on Play Store, or Legal &amp; Privacy Policy). Core reel tracking and blocking work completely offline.</p>
+
+    <h2>7. Data Retention and Deletion</h2>
+    <ul>
+      <li>Local preferences and daily SQLite scroll history remain on your device until you clear app storage or uninstall the app.</li>
+      <li>Uninstalling the app permanently deletes all local counts, history, and preferences.</li>
+      <li>If you used optional <strong>Sign In with Google</strong>, you can tap <strong>Logout</strong> in Profile at any time, revoke app access from your Google Account permissions, or email us to request deletion of your Firebase Authentication account record.</li>
+    </ul>
+
+    <h2>8. Third-Party Services, Analytics, and Advertising</h2>
+    <p>Neither edition includes third-party advertising SDKs, analytics trackers, or crash-reporting libraries (no AdMob, Google Analytics, Firebase Analytics, Crashlytics, Facebook SDK, Adjust, or Mixpanel). The only third-party SDKs included are <strong>Google Play Services Auth</strong> and <strong>Firebase Authentication</strong> solely for optional Google Sign-In.</p>
+
+    <h2>9. Difference Between Free and Pro Editions</h2>
+    <p>Both ScrollBuddy and ScrollBuddy Pro follow the exact same privacy practices, collect the same optional account info if signed in, use the same Accessibility Service rules, and store tracking data locally on your device.</p>
+
+    <h2>10. Children's Privacy</h2>
+    <p>Neither app is directed to children under the age of 13 (or the minimum age required in your jurisdiction). Haneulix does not knowingly collect personal information from children.</p>
+
+    <h2>11. Changes to This Policy</h2>
+    <p>Haneulix may update this Privacy Policy if new features (such as cloud sync or social challenges) are added. Any updates will be posted at this URL with a revised effective date.</p>
+
+    <h2>12. Contact Us</h2>
+    <p>If you have questions about this Privacy Policy or wish to request deletion of your optional sign-in account data, contact <strong>Haneulix</strong>:</p>
+    <ul>
+      <li><strong>Company:</strong> Haneulix</li>
+      <li><strong>Email:</strong> <a href="mailto:haneulixofficial@gmail.com">haneulixofficial@gmail.com</a></li>
+      <li><strong>Apps on Google Play:</strong> ScrollBuddy: Track Every Reel &amp; ScrollBuddy Pro: Reel Tracker</li>
+    </ul>
+  </main>
+  <footer class="footer">
+    <div class="shell footer-main">
+      <a class="brand" href="../../#home"><img src="../../Dynamic%20Red%20Space-Tech%20Mark.png" alt="" class="brand-mark"><span>HANEULIX<span class="brand-dot">.</span></span></a>
+      <p>© 2026 Haneulix Technologies. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="../../main.js" defer></script>
 </body>
 </html>
