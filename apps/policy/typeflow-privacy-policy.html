@@ -1,5 +1,114 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#090b12"><meta name="robots" content="noindex"><title>TypeFlow Privacy Policy — Haneulix</title><link rel="stylesheet" href="../../style.css"></head>
-<body><main class="shell" style="max-width:760px;padding:64px 24px"><span class="eyebrow">POLICY MIGRATION</span><h1>TypeFlow Privacy Policy</h1><p>This policy page is being migrated into the Haneulix website. The previous page is no longer linked from this site. This notice is not a replacement privacy policy.</p><p>For current privacy information, please consult the app’s Google Play listing or contact <a href="mailto:haneulixofficial@gmail.com">haneulixofficial@gmail.com</a>.</p><a href="../index.html">← Back to Apps</a></main></body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <title>Privacy Policy — TypeFlow — Haneulix</title>
+  <link rel="icon" href="../../web_logo.png" type="image/png">
+  <link rel="stylesheet" href="../../style.css">
+  <style>
+    .policy-main { max-width: 900px; padding-top: 48px; padding-bottom: 80px; }
+    .policy-main h1 { margin: 16px 0 16px; font: 600 clamp(32px,5vw,52px)/1.08 var(--display); letter-spacing: -.045em; }
+    .policy-main h2 { margin: 36px 0 12px; font: 600 22px/1.25 var(--display); }
+    .policy-main h3 { margin: 24px 0 10px; font: 600 18px/1.3 var(--display); }
+    .policy-main p, .policy-main li { color: var(--muted); line-height: 1.75; }
+    .policy-main strong { color: var(--text); }
+    .policy-main a { color: var(--accent, #ff4d4d); }
+    .policy-main hr { border: 0; border-top: 1px solid var(--line); margin: 32px 0; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="../../index.html#home"><img src="../../web_logo.png" alt="" class="brand-mark"><span>HANEULIX<span class="brand-dot">.</span></span></a>
+      <a class="back-link" href="../index.html">← Back to Apps</a>
+    </nav>
+  </header>
+  <main class="shell policy-main">
+    <span class="eyebrow">PRIVACY POLICY — AI VOICE KEYBOARD — TYPEFLOW</span>
+    <h1>Privacy Policy for TypeFlow</h1>
+    <p><strong>Last updated:</strong> November 27, 2026 | <strong>Effective date:</strong> November 27, 2026</p>
+    <p>Welcome to TypeFlow (referred to as "we", "our", "us", or "the App", package: <code>com.tools.typeflow.ai</code>). We are committed to protecting your privacy and ensuring you have a transparent understanding of how your data is handled.</p>
+    <p>TypeFlow is a voice dictation and English refinement utility designed to transcribe your spoken voice in Indian vernacular languages (Hindi, Tamil, Telugu, Malayalam, Kannada, and Indian English) and convert it into polished, ready-to-send English text.</p>
+    <p>Please read this Privacy Policy carefully to understand our policies and practices regarding your information and how we handle it.</p>
+
+    <h2>1. Information We Process and How We Use It</h2>
+    <h3>A. Voice and Audio Data (<code>RECORD_AUDIO</code>)</h3>
+    <ul>
+      <li><strong>What We Access:</strong> When you explicitly tap the microphone button or the floating assistant orb, TypeFlow accesses your device's microphone via Android's built-in <code>SpeechRecognizer</code> API to capture your spoken words.</li>
+      <li><strong>How It Is Used:</strong> Audio is processed by Android's system speech recognition service (which may use on-device or Google's cloud speech recognition depending on your device settings) to convert speech into text.</li>
+      <li><strong>Data Retention:</strong> TypeFlow does <strong>NOT</strong> record, store, sell, or archive your raw voice recordings on any server. Once the spoken words are converted into text, the audio session is terminated.</li>
+    </ul>
+
+    <h3>B. Dictated Text and Translation / Polishing</h3>
+    <ul>
+      <li><strong>What We Process:</strong> The transcribed text you speak or type into TypeFlow.</li>
+      <li><strong>How It Is Used:</strong> Text is formatted, matched against local phrasing rules, and—when regional language translation is needed—sent over HTTPS to Google Translate (<code>translate.googleapis.com</code>) to generate English text before applying your selected tone (Professional, Casual Chat, Short &amp; Direct, or Grammar Polish).</li>
+      <li><strong>Data Retention:</strong> TypeFlow does <strong>NOT</strong> store your dictated messages on remote servers. Your selected language, tone, and app preferences are saved only locally on your device using Android <code>SharedPreferences</code>.</li>
+    </ul>
+
+    <h3>C. Authentication Information (Optional Google Sign-In)</h3>
+    <ul>
+      <li><strong>What We Access:</strong> If you choose to sign in with Google in the Profile tab, we receive basic profile information provided by Google Sign-In / Firebase Authentication (your name, email address, and profile photo URL).</li>
+      <li><strong>How It Is Used:</strong> This information is used solely to display your profile identity inside the app.</li>
+      <li><strong>Guest Mode:</strong> You can use all core voice dictation features without signing in.</li>
+    </ul>
+
+    <h2>2. Accessibility Service API Prominent Disclosure</h2>
+    <p>TypeFlow uses the Android Accessibility Service API (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>) exclusively to provide its core universal voice dictation and direct-paste feature across third-party apps.</p>
+    <p><strong>Exact Purpose of the Accessibility Service:</strong></p>
+    <ul>
+      <li><strong>Text Field Detection</strong> (<code>TYPE_VIEW_FOCUSED</code>, <code>TYPE_VIEW_CLICKED</code>, <code>TYPE_VIEW_TEXT_CHANGED</code>, <code>TYPE_WINDOW_STATE_CHANGED</code>): To identify when you tap into an editable text field in other apps so the floating Flow assistant bubble can appear conveniently.</li>
+      <li><strong>Direct Text Insertion</strong> (<code>ACTION_SET_TEXT</code>, <code>ACTION_PASTE</code>): To insert your dictated and polished English text directly into the active text field without requiring you to switch keyboards or manually copy-paste.</li>
+      <li><strong>Keyboard Visibility Detection</strong> (<code>TYPE_WINDOWS_CHANGED</code>): To show or hide the floating assistant bubble (<code>TYPE_ACCESSIBILITY_OVERLAY</code>) when your on-screen keyboard opens or closes.</li>
+    </ul>
+    <p><strong>Privacy Guarantees Regarding the Accessibility Service:</strong></p>
+    <ul>
+      <li><strong>No Personal Data Collection:</strong> TypeFlow does <strong>NOT</strong> read, collect, monitor, store, or transmit screen content, passwords, or keystrokes through the Accessibility Service API.</li>
+      <li><strong>Banking &amp; UPI App Exclusion:</strong> TypeFlow explicitly excludes major banking and UPI payment apps so the floating bubble does not appear over sensitive financial screens.</li>
+      <li><strong>No Audio Surveillance:</strong> The Accessibility Service does <strong>NOT</strong> record audio or monitor background activity.</li>
+      <li><strong>User Control:</strong> You can disable the Accessibility Service at any time in <em>Android Settings &gt; Accessibility &gt; Downloaded Apps &gt; TypeFlow</em>, or toggle the floating bubble off inside the app.</li>
+    </ul>
+
+    <h2>3. Third-Party Services</h2>
+    <p>We use the following third-party services in accordance with their own privacy policies:</p>
+    <ul>
+      <li><strong>Google Play Services / Google Sign-In &amp; Firebase Authentication:</strong> Used for optional user sign-in and account deletion. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> | <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy Policy</a></li>
+      <li><strong>Android SpeechRecognizer &amp; Google Translate:</strong> Used to transcribe spoken audio and translate non-English phrases into English when online translation is required.</li>
+    </ul>
+    <p>We do not sell, rent, or trade your personal information to data brokers, advertisers, or any third parties.</p>
+
+    <h2>4. Data Security</h2>
+    <ul>
+      <li>Network communications (such as authentication and translation requests) occur over HTTPS/TLS.</li>
+      <li>Local preferences are stored inside Android's private application sandbox (<code>SharedPreferences</code>).</li>
+      <li>We do not operate a separate backend database storing your voice recordings or dictations.</li>
+    </ul>
+
+    <h2>5. User Control and Data Deletion</h2>
+    <ul>
+      <li><strong>Revoke Permissions:</strong> You can revoke Microphone or Accessibility permissions at any time via Android's System Settings.</li>
+      <li><strong>Sign Out or Delete Account:</strong> If you signed in with Google, you can sign out or permanently delete your Firebase Authentication account and clear local profile data directly in the Profile tab, or contact us at <a href="mailto:haneulixofficial@gmail.com">haneulixofficial@gmail.com</a>.</li>
+    </ul>
+
+    <h2>6. Children's Privacy</h2>
+    <p>TypeFlow is not intended for use by children under the age of 13 (or under 16 in the European Economic Area). We do not knowingly collect personal information from children. If we discover that a child has provided us with personal information, we will delete it immediately.</p>
+
+    <h2>7. Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time to reflect changes in our practices or applicable Google Play policies. Any updates will be posted on this page with an updated "Last updated" date.</p>
+
+    <h2>8. Contact Us</h2>
+    <p>If you have any questions, concerns, or requests regarding this Privacy Policy or TypeFlow's privacy practices, please contact us at:</p>
+    <p><strong>Developer Email:</strong> <a href="mailto:haneulixofficial@gmail.com">haneulixofficial@gmail.com</a><br>
+    <strong>Package Name:</strong> <code>com.tools.typeflow.ai</code></p>
+  </main>
+  <footer class="footer">
+    <div class="shell footer-main">
+      <a class="brand" href="../../index.html#home"><img src="../../web_logo.png" alt="" class="brand-mark"><span>HANEULIX<span class="brand-dot">.</span></span></a>
+      <p>Thoughtful technology for what’s next.</p>
+      <a href="../index.html">Back to Apps <span>↗</span></a>
+    </div>
+  </footer>
+</body>
 </html>

@@ -56,16 +56,9 @@ if (location.hash) {
   requestAnimationFrame(() => scrollToFragment(location.hash));
 }
 
-// Use the original company logo file without altering its proportions.
-const companyLogo = new URL('/web_logo.png', location.origin).href;
+// Keep original company logo proportions without overwriting relative src paths.
 document.querySelectorAll('.brand-mark, .hero-logo, .about-stamp img').forEach((image) => {
-  image.src = companyLogo;
   image.style.objectFit = 'contain';
-});
-
-document.querySelectorAll('link[rel~="icon"]').forEach((icon) => {
-  icon.href = companyLogo;
-  icon.type = 'image/png';
 });
 
 // Add the LESS launcher card on the app directory without changing its layout.
