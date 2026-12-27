@@ -1,3 +1,36 @@
+const themeToggle = document.getElementById('theme-toggle');
+const root = document.documentElement;
+
+function applyTheme(theme) {
+  if (theme === 'light') {
+    root.setAttribute('data-theme', 'light');
+    if (themeToggle) {
+      themeToggle.textContent = '🌙';
+      themeToggle.setAttribute('aria-label', 'Switch to dark mode');
+      themeToggle.setAttribute('title', 'Switch to dark mode');
+    }
+  } else {
+    root.removeAttribute('data-theme');
+    if (themeToggle) {
+      themeToggle.textContent = '☀️';
+      themeToggle.setAttribute('aria-label', 'Switch to light mode');
+      themeToggle.setAttribute('title', 'Switch to light mode');
+    }
+  }
+}
+
+const savedTheme = localStorage.getItem('haneulix-theme');
+const initialTheme = savedTheme || (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+applyTheme(initialTheme);
+
+if (themeToggle) {
+  themeToggle.addEventListener('click', () => {
+    const nextTheme = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+    localStorage.setItem('haneulix-theme', nextTheme);
+    applyTheme(nextTheme);
+  });
+}
+
 const menuButton = document.querySelector('.menu-toggle');
 const navLinks = document.querySelector('.nav-links');
 
@@ -60,3 +93,29 @@ if (location.hash) {
 document.querySelectorAll('.brand-mark, .hero-logo, .about-stamp img').forEach((image) => {
   image.style.objectFit = 'contain';
 });
+
+const contactForm = document.getElementById('contact-form');
+if (contactForm) {
+  contactForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const nameInput = document.getElementById('contact-name');
+    const emailInput = document.getElementById('contact-email');
+    const messageInput = document.getElementById('contact-message');
+    const statusEl = document.getElementById('contact-status');
+
+    const name = nameInput ? nameInput.value.trim() : '';
+    const email = emailInput ? emailInput.value.trim() : '';
+    const message = messageInput ? messageInput.value.trim() : '';
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!name || !emailPattern.test(email) || !message) {
+      if (statusEl) statusEl.textContent = 'Please enter your name, a valid email, and a message.';
+      return;
+    }
+
+    const subject = encodeURIComponent(`Inquiry from ${name} — Haneulix Technologies`);
+    const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+    if (statusEl) statusEl.textContent = 'Opening your email client...';
+    window.location.href = `mailto:haneulixofficial@gmail.com?subject=${subject}&body=${body}`;
+  });
+}
