@@ -94,7 +94,20 @@ document.querySelectorAll('.brand-mark, .hero-logo, .about-stamp img').forEach((
   image.style.objectFit = 'contain';
 });
 
-const contactForm = document.getElementById('contact-form');
+const copyEmailBtn = document.getElementById('copy-email-btn');
+if (copyEmailBtn) {
+  copyEmailBtn.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText('haneulixofficial@gmail.com');
+      copyEmailBtn.textContent = 'Copied: haneulixofficial@gmail.com ✓';
+      setTimeout(() => {
+        copyEmailBtn.textContent = 'Copy email: haneulixofficial@gmail.com';
+      }, 2500);
+    } catch {
+      copyEmailBtn.textContent = 'Email: haneulixofficial@gmail.com';
+    }
+  });
+}
 if (contactForm) {
   contactForm.addEventListener('submit', (event) => {
     event.preventDefault();
