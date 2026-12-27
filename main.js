@@ -60,17 +60,3 @@ if (location.hash) {
 document.querySelectorAll('.brand-mark, .hero-logo, .about-stamp img').forEach((image) => {
   image.style.objectFit = 'contain';
 });
-
-// Add the LESS launcher card on the app directory without changing its layout.
-if (/\/apps\/?$/.test(location.pathname) || /\/apps\/index\.html$/.test(location.pathname)) {
-  const appsGrid = document.querySelector('.apps-grid');
-  if (appsGrid) {
-    fetch('./less-launcher-card.html')
-      .then((response) => {
-        if (!response.ok) throw new Error('Could not load the LESS app card.');
-        return response.text();
-      })
-      .then((cardMarkup) => appsGrid.insertAdjacentHTML('beforeend', cardMarkup))
-      .catch((error) => console.error(error));
-  }
-}
